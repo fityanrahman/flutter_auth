@@ -38,13 +38,13 @@ class _LoginScreenState extends State<LoginScreen> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   // 1. BRAND LOGO
-                  Center(child: Icon(Icons.keyboard, size: 48)),
+                  Center(child: Icon(Icons.key, size: 48)),
                   SizedBox(height: 24),
 
                   Text('Login', textAlign: TextAlign.center),
                   SizedBox(height: 32),
 
-                  // 3. EMAIL INPUT FIELD
+                  // 2. EMAIL INPUT FIELD
                   Text('Email Addresss'),
                   SizedBox(height: 8),
                   TextFormField(
@@ -71,7 +71,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   SizedBox(height: 18),
 
-                  // 4. PASSWORD INPUT FIELD
+                  // 3. PASSWORD INPUT FIELD
                   Text('Password'),
                   SizedBox(height: 8),
                   TextFormField(
@@ -106,32 +106,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   SizedBox(height: 10),
 
-                  // 5. FORGOT PASSWORD
-                  // Align(
-                  //   alignment: Alignment.centerRight,
-                  //   child: TextButton(
-                  //     onPressed: _isLoading
-                  //         ? null
-                  //         : () {
-                  //             // context.pushNamed(AppRouteName.forgotPassword);
-                  //           },
-                  //     style: TextButton.styleFrom(
-                  //       padding: EdgeInsets.zero,
-                  //       minimumSize: Size.zero,
-                  //       tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  //     ),
-                  //     child: Text(
-                  //       context.l10n.authForgotPassword,
-                  //       style: context.textTheme.labelMedium?.copyWith(
-                  //         color: colorScheme.primary,
-                  //         fontWeight: AppTypography.semiBold,
-                  //       ),
-                  //     ),
-                  //   ),
-                  // ),
-                  // SizedBox(height: 24.h),
-
-                  // 6. SIGN IN BUTTON
+                  // 4. SIGN IN BUTTON
                   FilledButton(
                     // onPressed: _isLoading ? null : _handleEmailLogin,
                     onPressed: _isLoading ? null : () {},
@@ -148,64 +123,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   SizedBox(height: 28),
 
-                  // // 7. DIVIDER
-                  // Row(
-                  //   children: [
-                  //     Expanded(
-                  //       child: Divider(color: colorScheme.outlineVariant),
-                  //     ),
-                  //     Padding(
-                  //       padding: EdgeInsets.symmetric(horizontal: 12.w),
-                  //       child: Text(
-                  //         context.l10n.authOrDivider,
-                  //         style: context.textTheme.labelSmall?.copyWith(
-                  //           color: colorScheme.outline,
-                  //           letterSpacing: 0.8,
-                  //         ),
-                  //       ),
-                  //     ),
-                  //     Expanded(
-                  //       child: Divider(color: colorScheme.outlineVariant),
-                  //     ),
-                  //   ],
-                  // ),
-                  // SizedBox(height: 24.h),
-
-                  // // 8. GOOGLE SIGN-IN BUTTON
-                  // OutlinedButton(
-                  //   style: OutlinedButton.styleFrom(
-                  //     foregroundColor: colorScheme.onSurface,
-                  //     side: BorderSide(
-                  //       color: colorScheme.outlineVariant.withValues(
-                  //         alpha: 0.8,
-                  //       ),
-                  //     ),
-                  //     shape: RoundedRectangleBorder(
-                  //       borderRadius: BorderRadius.circular(10.r),
-                  //     ),
-                  //     minimumSize: Size(double.infinity, 48.h),
-                  //   ),
-                  //   onPressed: _isLoading ? null : _handleGoogleLogin,
-                  //   child: Row(
-                  //     mainAxisAlignment: MainAxisAlignment.center,
-                  //     children: [
-                  //       CustomPaint(
-                  //         size: Size(20.w, 20.w),
-                  //         painter: _GoogleIconPainter(),
-                  //       ),
-                  //       SizedBox(width: 12.w),
-                  //       Text(
-                  //         context.l10n.authBtnGoogle,
-                  //         style: context.textTheme.labelLarge?.copyWith(
-                  //           fontWeight: AppTypography.semiBold,
-                  //         ),
-                  //       ),
-                  //     ],
-                  //   ),
-                  // ),
-                  // SizedBox(height: 32.h),
-
-                  // 9. SIGN UP REDIRECT FOOTER
+                  // 5. SIGN UP REDIRECT FOOTER
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [

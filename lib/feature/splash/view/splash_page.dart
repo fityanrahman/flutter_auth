@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_auth/feature/splash/view/splash_screen.dart';
 
 class SplashPage extends StatelessWidget {
   const SplashPage({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text('Flutter Auth')),
-      body: Center(child: Text('Welcome to Flutter Auth Demo')),
-    );
+    return const SplashScreen();
   }
 }

@@ -5,21 +5,27 @@ class SplashScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const SafeArea(
-      child: Center(
-        child: Column(
-          children: [
-            Icon(Icons.keyboard, size: 48),
-            SizedBox(height: 24),
-            Text(
-              'Flutter Auth',
-              style: TextStyle(
-                fontSize: 32,
-                fontWeight: FontWeight.bold,
-                color: Colors.blue,
+    return Scaffold(
+      body: SafeArea(
+        child: Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(Icons.key, size: 64, color: Colors.blue,),
+              SizedBox(height: 24),
+              Text(
+                'Flutter Auth',
+                style: TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.black87,
+                ),
               ),
-            ),
-          ],
+
+              SizedBox(height: 48),
+              CircularProgressIndicator(),
+            ],
+          ),
         ),
       ),
     );
