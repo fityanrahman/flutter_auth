@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_auth/core/config/app_routes.dart';
-import 'package:flutter_auth/feature/home/view/home_page.dart';
+import 'package:flutter_auth/feature/home/view/home_view.dart';
 import 'package:flutter_auth/feature/login/view/login_page.dart';
 import 'package:flutter_auth/feature/splash/view/splash_page.dart';
 import 'package:go_router/go_router.dart';
@@ -16,7 +16,7 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/${AppRoutes.home}',
       name: AppRoutes.home,
-      builder: (_, state) => const HomePage(),
+      builder: (_, state) => const HomeView(),
     ),
     GoRoute(
       path: '/${AppRoutes.splash}',
