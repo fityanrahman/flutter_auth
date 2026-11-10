@@ -17,15 +17,15 @@ class ProfileState extends Equatable {
     ProfileStatus? status,
     ProfileModel? profile,
     String? errorMessage,
+    bool clearError = false,
   }) {
     return ProfileState(
       status: status ?? this.status,
       profile: profile ?? this.profile,
-      errorMessage: errorMessage ?? this.errorMessage,
+      errorMessage: clearError ? null : errorMessage ?? this.errorMessage,
     );
   }
 
   @override
   List<Object?> get props => [status, profile, errorMessage];
 }
-

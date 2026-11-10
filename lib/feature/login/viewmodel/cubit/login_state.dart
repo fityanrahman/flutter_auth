@@ -13,6 +13,19 @@ class LoginState extends Equatable {
   final LoginModel? loginModel;
   final String? message;
 
+  LoginState copyWith({
+    LoginStatus? status,
+    LoginModel? loginModel,
+    String? message,
+    bool clearMessage = false,
+  }) {
+    return LoginState(
+      status: status ?? this.status,
+      loginModel: loginModel ?? this.loginModel,
+      message: clearMessage ? null : message ?? this.message,
+    );
+  }
+
   @override
-  List<Object> get props => [];
+  List<Object?> get props => [status, loginModel, message];
 }

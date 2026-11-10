@@ -1,25 +1,23 @@
 import 'package:dio/dio.dart';
+import 'package:flutter_auth/core/network/api_exception.dart';
 import 'package:flutter_auth/feature/home/model/profile_model.dart';
-// ignore: unused_import
-import 'package:flutter_auth/feature/login/model/api/login_api.dart';
 
 class ProfileApi {
   final Dio _dio;
 
   ProfileApi({Dio? dio}) : _dio = dio ?? Dio();
 
-  Future<ProfileModel> getProfile({required String token}) async {
-    final uri = Uri.https('dummyjson.com','/auth/me');
+  /// The `Authorization` header is added by the authenticated Dio client.
+  Future<ProfileModel> getProfile() async {
+    final uri = Uri.https('dummyjson.com', '/auth/me');
 
     try {
-        final response = await _dio.get(
-      uri.toString(),
-      options: Options(headers: {'Authorization': 'Bearer $token'}),
-    );
-          return ProfileModel.fromJson(response.data);
+      final response = await _dio.get(uri.toString());
+      return ProfileModel.fromJson(
+        Map<String, dynamic>.from(response.data as Map),
+      );
     } on DioException catch (e) {
-        throw Exception('Error getting profile: ${e.message}');
+      throw ApiException.fromDio(e);
     }
-
   }
 }

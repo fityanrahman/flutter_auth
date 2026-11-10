@@ -32,7 +32,7 @@ class _HomePageState extends State<HomePage> {
                 );
 
               case ProfileStatus.success:
-                return const HomeScreen();
+                return  HomeScreen(profile: state.profile!); 
 
               case ProfileStatus.failure:
                 return Center(

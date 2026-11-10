@@ -10,7 +10,7 @@ final rootNavigatorKey = GlobalKey<NavigatorState>();
 final GoRouter appRouter = GoRouter(
   observers: [],
   navigatorKey: rootNavigatorKey,
-  initialLocation: '/${AppRoutes.home}',
+  initialLocation: '/${AppRoutes.splash}',
   debugLogDiagnostics: true,
   routes: [
     GoRoute(
