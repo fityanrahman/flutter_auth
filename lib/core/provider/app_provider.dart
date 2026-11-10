@@ -39,7 +39,7 @@ class AppProvider {
       },
     );
 
-    profileCubit = ProfileCubit(api: ProfileApi(dio: dio));
+    // profileCubit = ProfileCubit(api: ProfileApi(dio: dio));
   }
 
   static List<BlocProvider> providers() {
@@ -47,7 +47,7 @@ class AppProvider {
 
     return [
       BlocProvider<LoginCubit>.value(value: loginCubit),
-      BlocProvider<ProfileCubit>.value(value: profileCubit),
+      // BlocProvider<ProfileCubit>.value(value: profileCubit),
     ];
   }
 }
